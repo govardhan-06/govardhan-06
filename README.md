@@ -2,18 +2,16 @@
 
 **AI Engineer · Agentic systems, voice AI and backend platforms**
 
-I build AI products that hold up in production. I'm a software engineer at [Neurality Health](https://www.neuralityhealth.ai/), where I work on voice agents, LLM workflows and the backend systems behind them for healthcare communication.
+I build AI products that hold up in production: voice agents, LLM workflows and the backend systems behind them. I like taking an idea from first prototype to something people can rely on.
 
-[Portfolio](https://govardhan06.me) · [Resume](https://govardhan06.me/resumes/govardhan-ai-engineer.pdf) · [LinkedIn](https://www.linkedin.com/in/govardhan-a-r-29a700285) · [Email](mailto:govardhanar06@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/govardhan-a-r-29a700285) · [Email](mailto:govardhanar06@gmail.com)
 
-## What I work on
+## What I build
 
-- **Agentic AI:** leading engineering on an internal platform that investigates production issues autonomously, from architecture through evaluation and integration.
-- **Voice agents and LLM workflows:** improving the reliability of conversational agents through debugging, prompt refinement and workflow design.
+- **Agentic systems:** agents that investigate problems autonomously, built from architecture through evaluation and integration.
+- **Voice agents and LLM workflows:** conversational agents made reliable through debugging, prompt refinement and workflow design.
 - **Conversation intelligence:** pipelines that classify call, chat and SMS transcripts and turn them into structured insights.
-- **Backend and data:** reporting APIs and PostgreSQL workflows, including work that cut worst-case response times by more than 80%.
-
-Most of my professional work lives in private repositories. The projects below are public.
+- **Backend and data:** APIs and PostgreSQL workflows, including work that cut worst-case response times by more than 80%.
 
 ## Selected projects
 
